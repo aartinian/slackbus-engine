@@ -1,0 +1,28 @@
+[package]
+name = "slackbus-engine"
+version = "0.1.0"
+description = "Numerical engine for steady-state AC power-flow analysis."
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+nalgebra = { workspace = true }
+num-complex = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+serde = { workspace = true, optional = true }
+
+[features]
+default = []
+serde = ["dep:serde"]
+
+[dev-dependencies]
+serde_json = { workspace = true }
+criterion = { workspace = true }
+
+# The [[bench]] target is declared in Task 16, when benches/case14.rs is created.
+
+[lints]
+workspace = true

@@ -1,0 +1,7 @@
+/target
+**/*.rs.bk
+Cargo.lock.bak
+.DS_Store
+
+# local-only docs (roadmap, implementation plans, ideas, etc.)
+/docs/
